@@ -1,0 +1,102 @@
+
+==== NEW RUN @ 2026-07-13 18:20:57 ====
+[E000] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.636
+[E000] train_avg=0.004832 val=0.003345 epoch_time_s=30.71 max_gpu_mem_MB=3543.7
+[E001] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.484
+[E001] train_avg=0.003127 val=0.003166 epoch_time_s=29.38 max_gpu_mem_MB=3544.1
+[E002] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.797
+[E002] train_avg=0.002910 val=0.002917 epoch_time_s=29.37 max_gpu_mem_MB=3544.1
+[E003] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.473
+[E003] train_avg=0.002762 val=0.002785 epoch_time_s=29.72 max_gpu_mem_MB=3544.1
+[E004] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.190
+[E004] train_avg=0.002657 val=0.002822 epoch_time_s=29.43 max_gpu_mem_MB=3544.1
+[E005] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.823
+[E005] train_avg=0.002657 val=0.002700 epoch_time_s=29.51 max_gpu_mem_MB=3544.1
+[E006] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.207
+[E006] train_avg=0.002543 val=0.002692 epoch_time_s=29.64 max_gpu_mem_MB=3544.1
+[E007] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.029
+[E007] train_avg=0.002489 val=0.002658 epoch_time_s=30.36 max_gpu_mem_MB=3544.1
+[E008] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.858
+[E008] train_avg=0.002470 val=0.002629 epoch_time_s=30.05 max_gpu_mem_MB=3544.1
+[E009] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.167
+[E009] train_avg=0.002429 val=0.002637 epoch_time_s=29.86 max_gpu_mem_MB=3544.1
+[E010] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.848
+[E010] train_avg=0.002393 val=0.002584 epoch_time_s=29.82 max_gpu_mem_MB=3544.1
+[E011] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.912
+[E011] train_avg=0.002387 val=0.002583 epoch_time_s=29.56 max_gpu_mem_MB=3544.1
+[E012] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.965
+[E012] train_avg=0.002357 val=0.002543 epoch_time_s=29.59 max_gpu_mem_MB=3544.1
+[E013] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.977
+[E013] train_avg=0.002331 val=0.002636 epoch_time_s=30.50 max_gpu_mem_MB=3544.1
+[E014] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=27.034
+[E014] train_avg=0.002330 val=0.002548 epoch_time_s=29.63 max_gpu_mem_MB=3544.1
+[E015] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.719
+[E015] train_avg=0.002311 val=0.002524 epoch_time_s=29.97 max_gpu_mem_MB=3544.1
+[E016] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.799
+[E016] train_avg=0.002308 val=0.002591 epoch_time_s=30.33 max_gpu_mem_MB=3544.1
+[E017] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.364
+[E017] train_avg=0.002280 val=0.002532 epoch_time_s=29.48 max_gpu_mem_MB=3544.1
+[E018] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.089
+[E018] train_avg=0.002284 val=0.002721 epoch_time_s=29.50 max_gpu_mem_MB=3544.1
+[E019] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.982
+[E019] train_avg=0.002273 val=0.002518 epoch_time_s=29.58 max_gpu_mem_MB=3544.1
+[E020] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.132
+[E020] train_avg=0.002239 val=0.002509 epoch_time_s=30.47 max_gpu_mem_MB=3544.1
+[E021] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=27.146
+[E021] train_avg=0.002231 val=0.002490 epoch_time_s=29.68 max_gpu_mem_MB=3544.1
+[E022] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.059
+[E022] train_avg=0.002221 val=0.002506 epoch_time_s=29.50 max_gpu_mem_MB=3544.1
+[E023] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.863
+[E023] train_avg=0.002214 val=0.002501 epoch_time_s=29.10 max_gpu_mem_MB=3544.1
+[E024] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.699
+[E024] train_avg=0.002210 val=0.002500 epoch_time_s=29.34 max_gpu_mem_MB=3544.1
+[E025] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.639
+[E025] train_avg=0.002198 val=0.002461 epoch_time_s=29.46 max_gpu_mem_MB=3544.1
+[E026] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.239
+[E026] train_avg=0.002187 val=0.002444 epoch_time_s=29.11 max_gpu_mem_MB=3544.1
+[E027] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.666
+[E027] train_avg=0.002174 val=0.002486 epoch_time_s=28.93 max_gpu_mem_MB=3544.1
+[E028] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.695
+[E028] train_avg=0.002185 val=0.002444 epoch_time_s=29.38 max_gpu_mem_MB=3544.1
+[E029] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.474
+[E029] train_avg=0.002169 val=0.002424 epoch_time_s=29.63 max_gpu_mem_MB=3544.1
+[E030] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.696
+[E030] train_avg=0.002193 val=0.002450 epoch_time_s=29.65 max_gpu_mem_MB=3544.1
+[E031] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.752
+[E031] train_avg=0.002142 val=0.002441 epoch_time_s=28.94 max_gpu_mem_MB=3544.1
+[E032] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.969
+[E032] train_avg=0.002158 val=0.002425 epoch_time_s=29.55 max_gpu_mem_MB=3544.1
+[E033] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.834
+[E033] train_avg=0.002154 val=0.002422 epoch_time_s=29.32 max_gpu_mem_MB=3544.1
+[E034] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.666
+[E034] train_avg=0.002124 val=0.002457 epoch_time_s=28.93 max_gpu_mem_MB=3544.1
+[E035] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.088
+[E035] train_avg=0.002129 val=0.002453 epoch_time_s=29.13 max_gpu_mem_MB=3544.1
+[E036] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.887
+[E036] train_avg=0.002114 val=0.002401 epoch_time_s=28.93 max_gpu_mem_MB=3544.1
+[E037] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.190
+[E037] train_avg=0.002151 val=0.002400 epoch_time_s=29.18 max_gpu_mem_MB=3544.1
+[E038] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.661
+[E038] train_avg=0.002124 val=0.002430 epoch_time_s=29.58 max_gpu_mem_MB=3544.1
+[E039] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.985
+[E039] train_avg=0.002122 val=0.002392 epoch_time_s=29.21 max_gpu_mem_MB=3544.1
+[E040] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.430
+[E040] train_avg=0.002103 val=0.002523 epoch_time_s=28.87 max_gpu_mem_MB=3544.1
+[E041] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.919
+[E041] train_avg=0.002102 val=0.002403 epoch_time_s=28.88 max_gpu_mem_MB=3544.1
+[E042] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.973
+[E042] train_avg=0.002116 val=0.002407 epoch_time_s=29.09 max_gpu_mem_MB=3544.1
+[E043] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.917
+[E043] train_avg=0.002084 val=0.002415 epoch_time_s=28.95 max_gpu_mem_MB=3544.1
+[E044] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.763
+[E044] train_avg=0.002076 val=0.002396 epoch_time_s=28.90 max_gpu_mem_MB=3544.1
+[E045] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.870
+[E045] train_avg=0.002073 val=0.002416 epoch_time_s=29.07 max_gpu_mem_MB=3544.1
+[E046] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.115
+[E046] train_avg=0.002084 val=0.002454 epoch_time_s=28.89 max_gpu_mem_MB=3544.1
+[E047] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=26.188
+[E047] train_avg=0.002099 val=0.002380 epoch_time_s=28.95 max_gpu_mem_MB=3544.1
+[E048] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.825
+[E048] train_avg=0.002053 val=0.002432 epoch_time_s=28.91 max_gpu_mem_MB=3544.1
+[E049] TX(f32)=1.141MB TX(int8)=0.285MB shapes=(torch.Size([2, 4, 32, 32, 32]), torch.Size([2, 4, 16, 16, 16]), torch.Size([2, 4, 8, 8, 8])) infer_ms=25.696
+[E049] train_avg=0.002063 val=0.002377 epoch_time_s=29.20 max_gpu_mem_MB=3544.1

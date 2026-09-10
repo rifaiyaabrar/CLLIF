@@ -1,0 +1,2 @@
+total_params=462793
+trainable_params=462793

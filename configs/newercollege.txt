@@ -1,0 +1,24 @@
+# paths
+data_dir=../datasets/Kitti/Kitti_npz
+split_file=../datasets/Kitti/Kitti_npz/kitti_split.npz
+#data_dir=../datasets/Newercollege/Newercollege_npz
+#split_file=../datasets/Newercollege/Newercollege_npz/newercollege_split.npz
+
+
+# dataset format
+input_res=128
+num_points=4096
+bb_min=-0.5
+bb_max=0.5
+#exp_name= NewerCollege_exp
+exp_name= Kitti_exp
+sample_std_dev= [0.01 ,0.02, 0.04]
+sample_ratio = [0.7, 0.25, 0.05]
+snr_db=10
+# training
+num_sample_points_training=200000
+batch_size=2
+lr=1e-4
+optimizer=Adam
+gpu=all
+num_epochs=50
