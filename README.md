@@ -1,7 +1,7 @@
-# Convolutional Neural Network-based Efficient Dense Point Cloud Generation using Unsigned Distance Fields
- Dense Point Cloud Generation
+# COMMUNICATION-AWARE IMPLICIT NEURAL FIELDS FOR OUTDOOR LIDAR SCENE
+RECONSTRUCTION
 
 # Training 
-``python train.py --config configs/shapenet_cars.txt``
+``python train.py --config configs/newercollege.txt``
 # Generation 
-``python generate.py --config configs/shapenet_cars.txt``
+``python generate_wmetrics.py --config configs/newercollege.txt``
