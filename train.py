@@ -16,7 +16,8 @@ cfg = cfg_loader.get_config()
 net = model.LightNDF_JSCC(
     cz=8,
     hidden_dim=128,
-    snr_db_train= cfg.snr_db,
+    snr_db_train=(0.0, 20.0), 
+    #snr_db_train= cfg.snr_db,
     inject_noise_in_eval=True
 ) 
 
