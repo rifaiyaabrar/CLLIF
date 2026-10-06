@@ -174,7 +174,7 @@ class Trainer(object):
         p = torch.clamp(p, -1.0, 1.0)
        
         snr_db = self.snr_db
-        df_pred = self.model(p, inputs, snr_db=snr_db)
+        df_pred = self.model(p, inputs, snr_db=None)
 
         # --- force shapes: (B,N) ---
         if df_pred.dim() == 3 and df_pred.shape[-1] == 1:
