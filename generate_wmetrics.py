@@ -30,11 +30,7 @@ def safe_item(x, default=None):
 
 
 
-# ----------------------------
-# EDIT THIS: folder that contains test_01.h5 etc
-# ----------------------------
-# H5_DIR = "/4096_SHINECOMPAT_4RAD_DiffTEST_PERFRAME"
-H5_DIR = "/4096_h5_norm_metas"
+H5_DIR = "/4096_h5_norm_metas" #kitti
 
 
 def chamfer_l2(a: np.ndarray, b: np.ndarray) -> float:
